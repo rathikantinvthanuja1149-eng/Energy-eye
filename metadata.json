@@ -1,0 +1,6 @@
+{
+  "name": "Power Guard – Smart Electricity Monitoring System",
+  "description": "Smart electricity monitoring software prototype for colleges, schools, and offices to track consumption, detect wastage, and manage alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
